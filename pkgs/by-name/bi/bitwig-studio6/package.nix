@@ -4,6 +4,7 @@
   autoPatchelfHook,
   bubblewrap,
   cairo,
+  curl,
   dpkg,
   fetchurl,
   fontconfig,
@@ -61,6 +62,8 @@ stdenv.mkDerivation (finalAttrs: {
     alsa-lib
     atk
     cairo
+    curl
+    fontconfig
     freetype
     gdk-pixbuf
     glib
