@@ -12,13 +12,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "scantailor-advanced";
-  version = "1.0.19";
+  version = "1.2.1";
 
   src = fetchFromGitHub {
-    owner = "vigri";
+    owner = "ScanTailor-Advanced";
     repo = "scantailor-advanced";
     rev = "v${finalAttrs.version}";
-    sha256 = "sha256-mvoCoYdRTgXW5t8yd9Y9TOl7D3RDVwcjUv2YDUWrtRI=";
+    sha256 = "sha256-7TCEbTf1OJuU/MidEwAwwXxIctKDlwBDXLKLTXCi+OQ=";
   };
 
   nativeBuildInputs = [
